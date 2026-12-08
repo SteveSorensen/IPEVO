@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+*.xcuserdata/
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+.swiftpm/
+Package.resolved

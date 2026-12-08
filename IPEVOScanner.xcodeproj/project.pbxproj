@@ -1,0 +1,345 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0001010000000000000001 /* IPEVOScannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0001010000000000000001 /* IPEVOScannerApp.swift */; };
+		1A0001020000000000000001 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0001020000000000000001 /* AppSettings.swift */; };
+		1A0001030000000000000001 /* CapturedPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0001030000000000000001 /* CapturedPage.swift */; };
+		1A0001040000000000000001 /* CameraManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0001040000000000000001 /* CameraManager.swift */; };
+		1A0001050000000000000001 /* DocumentFrameDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0001050000000000000001 /* DocumentFrameDetector.swift */; };
+		1A0001060000000000000001 /* IPEVOHIDController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0001060000000000000001 /* IPEVOHIDController.swift */; };
+		1A0001070000000000000001 /* SessionStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0001070000000000000001 /* SessionStorage.swift */; };
+		1A0001080000000000000001 /* AGYOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0001080000000000000001 /* AGYOCRService.swift */; };
+		1A0001090000000000000001 /* ScannerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0001090000000000000001 /* ScannerViewModel.swift */; };
+		1A00010A0000000000000001 /* LivePreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B00010A0000000000000001 /* LivePreviewView.swift */; };
+		1A00010B0000000000000001 /* PageStripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B00010B0000000000000001 /* PageStripView.swift */; };
+		1A00010C0000000000000001 /* OCRResultSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B00010C0000000000000001 /* OCRResultSheet.swift */; };
+		1A00010D0000000000000001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B00010D0000000000000001 /* SettingsView.swift */; };
+		1A00010E0000000000000001 /* MainScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B00010E0000000000000001 /* MainScannerView.swift */; };
+		1A0001120000000000000001 /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0001120000000000000001 /* DesignTokens.swift */; };
+		1A00010F0000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1B00010F0000000000000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1B0001000000000000000001 /* IPEVO Scanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "IPEVO Scanner.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B0001010000000000000001 /* IPEVOScannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPEVOScannerApp.swift; sourceTree = "<group>"; };
+		1B0001020000000000000001 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		1B0001030000000000000001 /* CapturedPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapturedPage.swift; sourceTree = "<group>"; };
+		1B0001040000000000000001 /* CameraManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraManager.swift; sourceTree = "<group>"; };
+		1B0001050000000000000001 /* DocumentFrameDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentFrameDetector.swift; sourceTree = "<group>"; };
+		1B0001060000000000000001 /* IPEVOHIDController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPEVOHIDController.swift; sourceTree = "<group>"; };
+		1B0001070000000000000001 /* SessionStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStorage.swift; sourceTree = "<group>"; };
+		1B0001080000000000000001 /* AGYOCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AGYOCRService.swift; sourceTree = "<group>"; };
+		1B0001090000000000000001 /* ScannerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerViewModel.swift; sourceTree = "<group>"; };
+		1B00010A0000000000000001 /* LivePreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivePreviewView.swift; sourceTree = "<group>"; };
+		1B00010B0000000000000001 /* PageStripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageStripView.swift; sourceTree = "<group>"; };
+		1B00010C0000000000000001 /* OCRResultSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRResultSheet.swift; sourceTree = "<group>"; };
+		1B00010D0000000000000001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1B00010E0000000000000001 /* MainScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainScannerView.swift; sourceTree = "<group>"; };
+		1B0001120000000000000001 /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		1B00010F0000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1B0001100000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1B0001110000000000000001 /* IPEVOScanner.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = IPEVOScanner.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1C0001000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1D0001000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				1D0001010000000000000001 /* Sources */,
+				1D0001080000000000000001 /* Resources */,
+				1D0001090000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1D0001010000000000000001 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1D0001020000000000000001 /* IPEVOScannerApp */,
+				1D0001030000000000000001 /* IPEVOScanner */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		1D0001020000000000000001 /* IPEVOScannerApp */ = {
+			isa = PBXGroup;
+			children = (
+				1B0001010000000000000001 /* IPEVOScannerApp.swift */,
+			);
+			path = IPEVOScannerApp;
+			sourceTree = "<group>";
+		};
+		1D0001030000000000000001 /* IPEVOScanner */ = {
+			isa = PBXGroup;
+			children = (
+				1D0001040000000000000001 /* Models */,
+				1D0001050000000000000001 /* Services */,
+				1D0001060000000000000001 /* ViewModels */,
+				1D0001070000000000000001 /* Views */,
+			);
+			path = IPEVOScanner;
+			sourceTree = "<group>";
+		};
+		1D0001040000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1B0001020000000000000001 /* AppSettings.swift */,
+				1B0001030000000000000001 /* CapturedPage.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1D0001050000000000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1B0001040000000000000001 /* CameraManager.swift */,
+				1B0001050000000000000001 /* DocumentFrameDetector.swift */,
+				1B0001060000000000000001 /* IPEVOHIDController.swift */,
+				1B0001070000000000000001 /* SessionStorage.swift */,
+				1B0001080000000000000001 /* AGYOCRService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1D0001060000000000000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				1B0001090000000000000001 /* ScannerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		1D0001070000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1B00010A0000000000000001 /* LivePreviewView.swift */,
+				1B00010B0000000000000001 /* PageStripView.swift */,
+				1B00010C0000000000000001 /* OCRResultSheet.swift */,
+				1B00010D0000000000000001 /* SettingsView.swift */,
+				1B00010E0000000000000001 /* MainScannerView.swift */,
+				1B0001120000000000000001 /* DesignTokens.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1D0001080000000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1B00010F0000000000000001 /* Assets.xcassets */,
+				1B0001100000000000000001 /* Info.plist */,
+				1B0001110000000000000001 /* IPEVOScanner.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		1D0001090000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1B0001000000000000000001 /* IPEVO Scanner.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1E0001000000000000000001 /* IPEVO Scanner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1F0001020000000000000001 /* Build configuration list for PBXNativeTarget "IPEVO Scanner" */;
+			buildPhases = (
+				1E0001010000000000000001 /* Sources */,
+				1C0001000000000000000001 /* Frameworks */,
+				1E0001020000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "IPEVO Scanner";
+			productName = "IPEVO Scanner";
+			productReference = 1B0001000000000000000001 /* IPEVO Scanner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1E0002000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1E0001000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 1F0001010000000000000001 /* Build configuration list for PBXProject "IPEVOScanner" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1D0001000000000000000001;
+			productRefGroup = 1D0001090000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1E0001000000000000000001 /* IPEVO Scanner */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1E0001020000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A00010F0000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1E0001010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0001010000000000000001 /* IPEVOScannerApp.swift in Sources */,
+				1A0001020000000000000001 /* AppSettings.swift in Sources */,
+				1A0001030000000000000001 /* CapturedPage.swift in Sources */,
+				1A0001040000000000000001 /* CameraManager.swift in Sources */,
+				1A0001050000000000000001 /* DocumentFrameDetector.swift in Sources */,
+				1A0001060000000000000001 /* IPEVOHIDController.swift in Sources */,
+				1A0001070000000000000001 /* SessionStorage.swift in Sources */,
+				1A0001080000000000000001 /* AGYOCRService.swift in Sources */,
+				1A0001090000000000000001 /* ScannerViewModel.swift in Sources */,
+				1A00010A0000000000000001 /* LivePreviewView.swift in Sources */,
+				1A00010B0000000000000001 /* PageStripView.swift in Sources */,
+				1A00010C0000000000000001 /* OCRResultSheet.swift in Sources */,
+				1A00010D0000000000000001 /* SettingsView.swift in Sources */,
+				1A00010E0000000000000001 /* MainScannerView.swift in Sources */,
+				1A0001120000000000000001 /* DesignTokens.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1F0002010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1F0002020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		1F0002030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Resources/IPEVOScanner.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				EXECUTABLE_NAME = IPEVOScanner;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.stevesorensen.ipevoscanner;
+				PRODUCT_NAME = "IPEVO Scanner";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1F0002040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Resources/IPEVOScanner.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				EXECUTABLE_NAME = IPEVOScanner;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.stevesorensen.ipevoscanner;
+				PRODUCT_NAME = "IPEVO Scanner";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1F0001010000000000000001 /* Build configuration list for PBXProject "IPEVOScanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F0002010000000000000001 /* Debug */,
+				1F0002020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1F0001020000000000000001 /* Build configuration list for PBXNativeTarget "IPEVO Scanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F0002030000000000000001 /* Debug */,
+				1F0002040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1E0002000000000000000001 /* Project object */;
+}
